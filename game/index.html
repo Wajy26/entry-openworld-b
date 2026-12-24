@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terracefall Courier — a cliff-city open world</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #1d3557; }
+  #game-canvas { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  #fallback-note { position: absolute; left: 12px; bottom: 12px; color: #fefae0;
+    font: 13px "Space Grotesk", system-ui, sans-serif; opacity: .0; }
+</style>
+</head>
+<body>
+<canvas id="game-canvas" width="1280" height="720"></canvas>
+<div id="fallback-note">Terracefall Courier needs JavaScript and a keyboard.</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
